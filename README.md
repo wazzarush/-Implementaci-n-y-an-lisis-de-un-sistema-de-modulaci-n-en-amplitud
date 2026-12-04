@@ -14,7 +14,7 @@ y análisis de su desempeño con **ruido, atenuación, distorsión y sobremodula
 
 ## Cómo ejecutarlo
 ```bash
-git clone https://github.com/<tu-usuario>/am-modulacion.git
+git clone https://github.com/wazzarush/am-modulacion.git
 cd am-modulacion
 pip install -r requirements.txt
 python modulacion_am.py
